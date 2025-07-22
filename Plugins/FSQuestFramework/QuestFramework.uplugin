@@ -1,0 +1,45 @@
+{
+	"FileVersion": 3,
+	"Version": 5,
+	"VersionName": "1.2.1",
+	"FriendlyName": "QuestFramework",
+	"Description": "A coding framework to implement quests and custom editor tools to create quests in a node-based editor.",
+	"Category": "Other",
+	"CreatedBy": "Fullstag Interactive",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/f90529ae554f4f299c418ca72cb1f2fe",
+	"SupportURL": "",
+	"EngineVersion": "5.4",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "QuestFramework",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		},
+		{
+			"Name": "QuestFrameworkExtension",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			],
+			"AdditionalDependencies": [
+				"QuestFramework"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModelViewViewModel",
+			"Enabled": true
+		}
+	]
+}

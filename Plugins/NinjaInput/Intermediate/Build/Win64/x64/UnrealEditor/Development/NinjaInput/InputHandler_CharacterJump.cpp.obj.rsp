@@ -1,0 +1,46 @@
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Source\NinjaInput\Private\InputHandlers\InputHandler_CharacterJump.cpp"
+/FI"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Intermediate\Build\Win64\x64\Test_CEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.NoValFmtStr.ValApi.Cpp20.InclOrderOldest.h"
+/FI"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInput\Definitions.NinjaInput.h"
+/Yu"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Intermediate\Build\Win64\x64\Test_CEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.NoValFmtStr.ValApi.Cpp20.InclOrderOldest.h"
+/Fp"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Intermediate\Build\Win64\x64\Test_CEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.NoValFmtStr.ValApi.Cpp20.InclOrderOldest.h.pch"
+/Fo"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInput\InputHandler_CharacterJump.cpp.obj"
+/sourceDependencies "D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInput\InputHandler_CharacterJump.cpp.dep.json"
+@"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInput\NinjaInput.Shared.rsp"
+/Zc:inline
+/nologo
+/Oi
+/FC
+/c
+/Gw
+/Gy
+/utf-8
+/wd4819
+/Zc:hiddenFriend
+/Zc:__cplusplus
+/D_CRT_STDIO_LEGACY_WIDE_SPECIFIERS=1
+/D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1
+/D_WINDLL
+/D_DISABLE_EXTENDED_ALIGNED_STORAGE
+/Ob2
+/d2ExtendedWarningInfo
+/Ox
+/Ot
+/GF
+/errorReport:prompt
+/EHsc
+/DPLATFORM_EXCEPTIONS_DISABLED=0
+/Z7
+/MD
+/bigobj
+/fp:fast
+/Zo
+/Zp8
+/we4668
+/wd4244
+/wd4838
+/TP
+/GR-
+/W4
+/std:c++20
+/Zc:preprocessor
+/wd5054

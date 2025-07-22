@@ -1,0 +1,42 @@
+{
+	"FileVersion": 3,
+	"Version": 12,
+	"VersionName": "1.9.0",
+	"FriendlyName": "Kronos Matchmaking",
+	"Description": "Online Subsystem based matchmaking solution for Unreal Engine.",
+	"Category": "Online",
+	"CreatedBy": "Horizon Games",
+	"CreatedByURL": "",
+	"DocsURL": "https://horizongames.gitbook.io/kronos-matchmaking/",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/3bb715b171684d23b2794bc34cb0a7da",
+	"SupportURL": "mailto:horizongames.contact@gmail.com",
+	"EngineVersion": "5.4",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "Kronos",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "OnlineFramework",
+			"Enabled": true
+		},
+		{
+			"Name": "OnlineSubsystem",
+			"Enabled": true
+		},
+		{
+			"Name": "OnlineSubsystemUtils",
+			"Enabled": true
+		}
+	]
+}

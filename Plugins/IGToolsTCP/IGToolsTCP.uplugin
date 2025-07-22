@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Texture Channel Packer",
+	"Description": "Pack texture channels directly in Unreal Editor",
+	"Category": "Other",
+	"CreatedBy": "Inu Games",
+	"CreatedByURL": "https://inu-games.com/",
+	"DocsURL": "https://inu-games.com/texture-channel-packer/",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/2620e5908c054480895560c229a5e4cc",
+	"SupportURL": "https://forums.unrealengine.com/t/texture-channel-packing-plugin-submitted/1385095",
+	"EngineVersion": "5.4.0",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true
+}

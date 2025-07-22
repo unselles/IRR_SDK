@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 7,
+	"VersionName": "1.2",
+	"FriendlyName": "MeshPack",
+	"Description": "MeshPack analyses and packs Static Meshes into Instanced Static Meshes when the game is packaged. No manual work. No destructive workflows. Instancing done right",
+	"Category": "Other",
+	"CreatedBy": "Tore Lervik",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/48729584a5804d8a969846b60752ecae",
+	"SupportURL": "",
+	"EngineVersion": "5.4",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true
+}

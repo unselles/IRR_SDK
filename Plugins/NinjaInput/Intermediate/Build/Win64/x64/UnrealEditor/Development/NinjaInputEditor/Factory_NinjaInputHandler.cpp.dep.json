@@ -1,0 +1,42 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainputeditor\\private\\factories\\factory_ninjainputhandler.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\intermediate\\build\\win64\\x64\\test_ceditor\\development\\unrealed\\sharedpch.unrealed.project.novalfmtstr.valapi.cpp20.inclorderoldest.h.pch",
+        "Includes": [
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ninjainputeditor\\definitions.ninjainputeditor.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainputeditor\\public\\factories\\factory_ninjainputhandler.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainputeditor\\uht\\factory_ninjainputhandler.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\kismetcompiler.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\bpterminal.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\edgraphcompilerutilities.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\blueprintgraph\\classes\\k2node_event.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\blueprintgraph\\classes\\k2node_eventnodeinterface.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\blueprintgraph\\uht\\k2node_eventnodeinterface.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\kismetcompilermisc.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\blueprintcompiledstatement.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\blueprintgraph\\uht\\k2node_event.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\kismetcompiledfunctioncontext.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\kismetcompiler\\public\\kismetcastingutils.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\public\\ninjainputhandler.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\gameplaytags\\classes\\gameplaytagcontainer.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\core\\public\\misc\\comparisonutility.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplaytags\\uht\\gameplaytagcontainer.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputaction.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputmodifiers.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputactionvalue.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputactionvalue.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputmodifiers.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputtriggers.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputtriggers.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputaction.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainput\\uht\\ninjainputhandler.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\public\\ninjainputhandlerblueprint.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainput\\uht\\ninjainputhandlerblueprint.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\editor\\unrealed\\public\\kismet2\\kismeteditorutilities.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

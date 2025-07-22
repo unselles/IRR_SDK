@@ -1,0 +1,31 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\private\\data\\ninjainputsetupdataasset.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\intermediate\\build\\win64\\x64\\test_ceditor\\development\\unrealed\\sharedpch.unrealed.project.novalfmtstr.valapi.cpp20.inclorderoldest.h.pch",
+        "Includes": [
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ninjainput\\definitions.ninjainput.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\public\\data\\ninjainputsetupdataasset.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\enhancedinputcomponent.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputaction.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputmodifiers.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputactionvalue.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputactionvalue.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputmodifiers.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputtriggers.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputtriggers.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputaction.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\enhancedinputcomponent.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainput\\uht\\ninjainputsetupdataasset.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\public\\ninjainputhandler.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\gameplaytags\\classes\\gameplaytagcontainer.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\core\\public\\misc\\comparisonutility.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplaytags\\uht\\gameplaytagcontainer.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainput\\uht\\ninjainputhandler.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainput\\public\\data\\ninjainputsetupdatavalidator.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

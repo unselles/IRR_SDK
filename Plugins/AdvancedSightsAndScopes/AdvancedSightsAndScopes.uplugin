@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "2.1",
+	"FriendlyName": "AdvancedScopesAndThermals",
+	"Description": "Advanced Scopes And Thermals",
+	"Category": "Advanced Scopes And Thermals",
+	"CreatedBy": "Sneaky Kitty Game Dev",
+	"CreatedByURL": "https://www.youtube.com/channel/UCYcDJPGvIUFxBTmXOZWFswQ",
+	"DocsURL": "https://docs.google.com/document/d/1Pt87LEwkMLBuQ7yFzh242jbiWwtBC05UrYwe_a81OdY/edit?usp=sharing",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/19c729aab9394c2ea95fe08eeb65629d",
+	"SupportURL": "https://discord.gg/W5g6pZXfjh",
+	"EngineVersion": "5.4",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "AdvancedSightsAndScopes",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}

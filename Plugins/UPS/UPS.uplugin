@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"Version": 0,
+	"VersionName": "1.1",
+	"FriendlyName": "AI Patrol & Action System",
+	"Description": "AI Patrol & Action System",
+	"Category": "AI",
+	"CreatedBy": "Rim2812",
+	"CreatedByURL": "https://www.linkedin.com/in/rim2812/",
+	"DocsURL": "https://docs.google.com/document/d/1UOmFFeqAXXgJcJuLAcR8zZO4Er06dDskCkKB-Ly6uzo/edit?usp=sharing",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/50c9d843ba5e4387862865800bb62cde",
+	"SupportURL": "rim2812@gmail.com",
+	"EngineVersion": "5.4",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "PatrolActionSystem",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Linux",
+				"Mac",
+				"IOS",
+				"Android"
+			]
+		}
+	]
+}

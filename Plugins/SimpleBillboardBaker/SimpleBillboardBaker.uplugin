@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SimpleBillboardBaker",
+	"Description": "A Simple Billboard Baker Tool for Unreal Engine that captures and bakes to textures the GBuffers Layers.",
+	"Category": "Other",
+	"CreatedBy": "Fabrizio Bergamo",
+	"CreatedByURL": "https://www.artstation.com/briz",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.4",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true
+}

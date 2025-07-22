@@ -1,0 +1,15 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NinjaInputEditor.cpp.obj": [
+			"Factory_NinjaInputHandler.gen.cpp.obj",
+			"Factory_NinjaInputSetup.gen.cpp.obj",
+			"NinjaInputEditor.init.gen.cpp.obj",
+			"AssetTypeAction_NinjaInputHandler.cpp.obj",
+			"AssetTypeAction_NinjaInputSetup.cpp.obj",
+			"Factory_NinjaInputHandler.cpp.obj",
+			"Factory_NinjaInputSetup.cpp.obj",
+			"NinjaInputEditor.cpp.obj"
+		]
+	}
+}

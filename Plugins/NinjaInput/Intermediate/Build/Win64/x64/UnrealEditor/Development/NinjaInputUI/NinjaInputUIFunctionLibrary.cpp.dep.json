@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainputui\\private\\ninjainputuifunctionlibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\intermediate\\build\\win64\\x64\\test_ceditor\\development\\unrealed\\sharedpch.unrealed.project.novalfmtstr.valapi.cpp20.inclorderoldest.h.pch",
+        "Includes": [
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ninjainputui\\definitions.ninjainputui.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\source\\ninjainputui\\public\\ninjainputuifunctionlibrary.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\source\\commoninput\\public\\commoninputmodetypes.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\intermediate\\build\\win64\\unrealeditor\\inc\\commoninput\\uht\\commoninputmodetypes.generated.h",
+            "d:\\unreal projects\\unreal projects\\_mods\\irr_sdk\\sdk\\plugins\\ninjainput\\intermediate\\build\\win64\\unrealeditor\\inc\\ninjainputui\\uht\\ninjainputuifunctionlibrary.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\source\\commonui\\public\\input\\commonuiactionrouterbase.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\source\\commonui\\public\\input\\uiactionbindinghandle.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\intermediate\\build\\win64\\unrealeditor\\inc\\commonui\\uht\\uiactionbindinghandle.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\commonui\\intermediate\\build\\win64\\unrealeditor\\inc\\commonui\\uht\\commonuiactionrouterbase.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

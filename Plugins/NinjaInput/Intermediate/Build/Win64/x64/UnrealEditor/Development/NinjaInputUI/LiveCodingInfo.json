@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NinjaInputUI.cpp.obj": [
+			"NinjaInputCommonUIActionRouter.gen.cpp.obj",
+			"NinjaInputUI.init.gen.cpp.obj",
+			"NinjaInputUIFunctionLibrary.gen.cpp.obj",
+			"NinjaInputCommonUIActionRouter.cpp.obj",
+			"NinjaInputUI.cpp.obj",
+			"NinjaInputUIFunctionLibrary.cpp.obj"
+		]
+	}
+}

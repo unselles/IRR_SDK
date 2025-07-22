@@ -1,0 +1,9 @@
+{
+	"BuildId": "33043543",
+	"Modules": 
+	{
+		"NinjaInput": "UnrealEditor-NinjaInput.dylib",
+		"NinjaInputEditor": "UnrealEditor-NinjaInputEditor.dylib",
+		"NinjaInputUI": "UnrealEditor-NinjaInputUI.dylib"
+	}
+}

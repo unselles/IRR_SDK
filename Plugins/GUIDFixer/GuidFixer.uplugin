@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "1.2",
+	"FriendlyName": "GUID Fixer",
+	"Description": "Fixes asset lighting GUIDs for Swarm lightning builds and texture streaming builds.\n\nAdds three new buttons under \"Tools\" in the toolbar in a section called in a section called \"GUID Fixer\"\nLoad the problematic level, click the button corresponding to your issue, and then Save All.",
+	"Category": "Other",
+	"CreatedBy": "sophie",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/40897ef99c8b4d00a4d05dc1ca8e0481",
+	"SupportURL": "https://github.com/davisctools/UnrealGuidFixer/issues",
+	"EngineVersion": "5.4",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": true
+}

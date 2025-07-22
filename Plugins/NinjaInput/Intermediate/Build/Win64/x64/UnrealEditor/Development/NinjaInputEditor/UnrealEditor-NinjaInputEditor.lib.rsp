@@ -1,0 +1,17 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-NinjaInputEditor.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Intermediate\Build\Win64\x64\Test_CEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.NoValFmtStr.ValApi.Cpp20.InclOrderOldest.h.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\Module.NinjaInputEditor.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\NinjaInputEditor.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\AssetTypeAction_NinjaInputHandler.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\AssetTypeAction_NinjaInputSetup.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\Factory_NinjaInputHandler.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\Factory_NinjaInputSetup.cpp.obj"
+"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\Default.rc2.res"
+/OUT:"D:\Unreal Projects\Unreal Projects\_Mods\IRR_SDK\SDK\Plugins\NinjaInput\Intermediate\Build\Win64\x64\UnrealEditor\Development\NinjaInputEditor\UnrealEditor-NinjaInputEditor.lib"
