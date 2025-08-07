@@ -344,10 +344,6 @@
 		{
 			"Name": "WWise",
 			"Enabled": true
-		},
-		{
-			"Name": "JsonAsAsset",
-			"Enabled": true
 		}
 	]
 }
